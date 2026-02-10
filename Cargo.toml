@@ -1,0 +1,18 @@
+[package]
+name = "beginner-dashboard"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ratatui = "0.30.0"
+# why? because duckduckgo suggested me
+# what dose it do? It handles layout, widgets (calender, calculator, clock) and colors.
+
+crossterm = "0.29"
+# why? because duckduckgo suggested me
+# What does it do? It is a low-level backend that allows me to:
+# - capture mouse clicks
+# - manupulate cursor position
+# - catch keys instantly without pressing enter. (raw-mode)
+
+ 
