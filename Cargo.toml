@@ -15,4 +15,31 @@ crossterm = "0.29"
 # - manupulate cursor position
 # - catch keys instantly without pressing enter. (raw-mode)
 
- 
+chrono = { version = "0.4", features = ["serde"] }
+# why? because it is the standard library for time in rust.
+# what does it do?
+# - getting the current time (Clock module)
+# - calculating the days in a month (Calender module)
+# 'features = ["serde"]' allows me to save Time objects directly into JSON files (in case i need it i the future)
+
+tokio = { version = "1.49", features = ["full"] }
+# what? it is the Async Engine
+# why? ddg suggested me
+# purpose? it is a runtime that allows my program to do multiple things at once, one thread canfetch the data while the UI stays smooth
+# 'feature = ["full"]' turns on all capabilitie (timers, io, task spanwing)
+
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+# what? the internet client
+# why? ddg suggested me
+# purpose? it allows Rust to make http requests (like a web browser)
+# - 'json': Allows it to automatically understand JSON responses from APIs.
+# - 'rustls-tls': A secure way to connect to HTTPS websites
+
+serde = { version = "1.0", features = ["derive"] }
+# what? data saving (serialization)
+# purpose? it is a framework for turning data structures into text (and vice versa)
+# - 'derive' allows me to just write '#[derive(Searilize)]' on my structs
+
+serde_json = "1.0"
+# what? json support
+# purpose? It handles the json data, i use it to save 'weather.json' and 'currency.json' files so that the app works offline.
