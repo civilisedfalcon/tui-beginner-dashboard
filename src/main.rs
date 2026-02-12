@@ -15,7 +15,8 @@ use crossterm::{
 };
 
 use ratatui::{
-    prelude::*,
+    layout::{Constraint, Direction, Layout},
+    style::{Color, Style},
     widgets::{Block, Borders, Paragraph},
 };
 
